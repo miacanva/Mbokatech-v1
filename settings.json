@@ -3,12 +3,28 @@
   "ownerNumber": "255623553450",
   "botName": "MbokaTech v1",
   "origin": "Tabora, Tanzania 🇹🇿",
-  "katabumpPath": "../",
+  "youtubeChannel": "https://youtube.com/@mbokatech?si=7z7vOGRWfRui0ujU",
   "channelUrl": "https://whatsapp.com/channel/0029VbDOWGGCsU9GS5DfkY0j",
   "prefix": ".",
+  "autoMessages": {
+    "firstMessageEnabled": true,
+    "firstMessageDelay": 5,
+    "firstMessageText": "Karibu ꧁✞ 💀Ᏽ𐋅Ꝋ𐌔𐌕 ✞ ꧂ !\nBoss wangu yupo offline sahini amechil zake hiko kitaa\nAtakujibu akirudi online so Stay tuned! 🙏"
+  },
+  "autoTyping": {
+    "enabled": true,
+    "duration": 12000
+  },
+  "autoRecording": {
+    "enabled": true,
+    "duration": 12000
+  },
   "features": {
     "alwaysOnline": true,
     "autoStatusReact": true,
+    "autoFirstMessage": true,
+    "autoTyping": true,
+    "autoRecording": true,
     "antiCall": true,
     "antiDelete": true,
     "groupAdminCommands": true,

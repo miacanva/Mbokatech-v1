@@ -1,4 +1,5 @@
 node_modules/
+session/
 .wwebjs_auth/
 .env
 *.log
@@ -10,3 +11,4 @@ dist/
 build/
 tmp/
 temp/
+creds.json

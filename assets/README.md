@@ -1,4 +1,4 @@
-# 🖼️ Assets Folder
+# Bot Images
 
 Place your bot images here:
 - logo.png
@@ -6,9 +6,4 @@ Place your bot images here:
 - welcome.jpg
 - icon.png
 
-Recommended sizes:
-- Logo: 512x512 px
-- Banner: 1280x720 px
-- Welcome: 1024x1024 px
-
-Made with ❤️ from Tabora, Tanzania 🇹🇿
+Made with love from Tabora, Tanzania
