@@ -31,5 +31,7 @@
     "songPlay": true,
     "aiEnabled": true,
     "imageEditing": true
-  }
+  },
+  "version": "2.1",
+  "storeWriteInterval": 10000
 }

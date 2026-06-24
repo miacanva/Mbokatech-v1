@@ -1,28 +1,40 @@
 {
-  "name": "mbokatech-v1-v2",
-  "version": "2.0.0",
-  "description": "MbokaTech v1 v2 - Advanced WhatsApp Bot",
-  "main": "src/index.js",
-  "type": "module",
+  "name": "mbokatech-v1",
+  "version": "2.1.0",
+  "description": "MbokaTech v1 v2 - Advanced WhatsApp Bot with Auto Status React, Auto Messages, Auto Typing/Recording",
+  "main": "main.js",
+  "type": "commonjs",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon src/index.js",
+    "start": "node main.js",
+    "dev": "nodemon main.js",
     "install-panel": "npm install --legacy-peer-deps",
-    "cleanup": "rm -rf session logs"
+    "cleanup": "rm -rf session logs temp"
   },
-  "author": "Sultan",
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "auto-message",
+    "tanzania"
+  ],
+  "author": "Sultan - Tabora, Tanzania",
   "license": "MIT",
   "dependencies": {
     "@whiskeysockets/baileys": "^6.4.0",
     "qrcode-terminal": "^0.12.0",
+    "qrcode": "^1.5.3",
     "dotenv": "^16.3.1",
     "chalk": "^4.1.2",
-    "pino": "^8.16.1"
+    "pino": "^8.16.1",
+    "pino-pretty": "^10.2.0",
+    "axios": "^1.6.0",
+    "moment-timezone": "^0.5.45",
+    "awesome-phonenumber": "^4.3.0"
   },
   "devDependencies": {
     "nodemon": "^3.0.1"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
   }
 }
