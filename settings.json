@@ -1,0 +1,19 @@
+{
+  "ownerName": "Sultan",
+  "ownerNumber": "255623553450",
+  "botName": "MbokaTech v1",
+  "origin": "Tabora, Tanzania 🇹🇿",
+  "katabumpPath": "../",
+  "channelUrl": "https://whatsapp.com/channel/0029VbDOWGGCsU9GS5DfkY0j",
+  "prefix": ".",
+  "features": {
+    "alwaysOnline": true,
+    "autoStatusReact": true,
+    "antiCall": true,
+    "antiDelete": true,
+    "groupAdminCommands": true,
+    "songPlay": true,
+    "aiEnabled": true,
+    "imageEditing": true
+  }
+}

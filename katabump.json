@@ -1,0 +1,20 @@
+{
+  "name": "MbokaTech v1",
+  "version": "1.0.0",
+  "description": "Advanced WhatsApp Bot - Tabora, Tanzania 🇹🇿",
+  "author": "Sultan",
+  "origin": "Tabora, Tanzania 🇹🇿",
+  "main": "src/index.js",
+  "type": "whatsapp-bot",
+  "autoStart": true,
+  "features": [
+    "Always Online Toggle",
+    "Auto Status React",
+    "Anti-Call Protection",
+    "Anti-Delete Recovery",
+    "Group Admin Commands",
+    "Song Play",
+    "AI Integration",
+    "Image Editing"
+  ]
+}
